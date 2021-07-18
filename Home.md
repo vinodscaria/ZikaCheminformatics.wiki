@@ -22,5 +22,7 @@ Of the four, the Random Forest model consistently performed the best for both th
 DATA FILES & DESCRIPTIONS
 
 The files table1.txt and table2.txt respectively contain all generated descriptors as well as remaining descriptors after pre-processing respectively.
+
 The .model files contain each of the 4 models created for each of the aids.
+
 The png files contain screenshots of each of the models created for each aid.
